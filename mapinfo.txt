@@ -5,3 +5,7 @@ doomednums{
 503 = Sw_LowCover
 504 = Sw_FullCover
 }
+gameinfo{
+	addeventhandlers = "Sw_LevelEventHandler"
+	playerclasses = "Sw_Player"
+}

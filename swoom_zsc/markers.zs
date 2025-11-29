@@ -17,6 +17,7 @@ class Sw_Opening:MapSpot{
 	default{
 		//$Title "Opening Marker"
 		//$Category "Swoom Markers"
+		radius 10;
 	}
 }
 // CORNER MARKERS - to be placed exactly on each corner

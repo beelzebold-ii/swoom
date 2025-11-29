@@ -38,9 +38,9 @@ maps
 		overrideceilheight = false;
 		overridebrightness = false;
 		uselongtexturenames = false;
-		viewpositionx = 122.1577f;
-		viewpositiony = 425.2974f;
-		viewscale = 0.8449996f;
+		viewpositionx = 4.932335f;
+		viewpositiony = 105.1635f;
+		viewscale = 1.856464f;
 		scriptcompiler = "zdoom_acs.cfg";
 		
 		grid
