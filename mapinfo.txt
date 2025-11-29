@@ -1,0 +1,7 @@
+doomednums{
+500 = Sw_Door
+501 = Sw_Opening
+502 = Sw_Corner
+503 = Sw_LowCover
+504 = Sw_FullCover
+}
